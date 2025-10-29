@@ -1,0 +1,5 @@
+{
+  "name": "RecipeLens",
+  "description": "RecipeLens is a web-based application designed to instantly generate a complete recipe from a single image of a dish. Users simply upload a photo, provide an optional dish name for context, and receive a detailed recipe complete with ingredients, step-by-step instructions, and a convenient shopping list.",
+  "requestFramePermissions": []
+}
